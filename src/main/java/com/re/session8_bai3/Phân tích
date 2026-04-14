@@ -1,0 +1,17 @@
+Phân tích đoạn code
+
+Phân tích I/O và thiết kế giải pháp (Phần 1)
+- Input: balance (Double) – số tiền khách hàng muốn rút.
+- Output: Hợp lệ → tiếp tục xử lý giao dịch; Không hợp lệ → trả về thông báo lỗi cho người dùng.
+
+Điều kiện kiểm tra:
+- Không được null.
+- Phải ≥ 50.000 VNĐ.
+- Phải là bội số của 10.000 VNĐ.
+- Không âm.
+
+
+if value == null → invalid
+else if value < 50000 → invalid
+else if value % 10000 != 0 → invalid
+else → valid
